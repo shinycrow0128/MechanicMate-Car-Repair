@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { ChevronLeft, ChevronRight, Car, Phone, FileText, Calendar, DollarSign } from "lucide-react"
+import { ChevronLeft, ChevronRight, Car, Phone, FileText, Calendar } from "lucide-react"
 import type { Job } from "@/lib/types"
 import { createClient } from "@/lib/supabase/client"
 import { useRouter } from "next/navigation"
@@ -112,12 +112,6 @@ export function JobCard({ job }: JobCardProps) {
                 <div className="flex items-center gap-2 text-sm text-muted-foreground">
                   <Calendar className="h-3.5 w-3.5" />
                   <span>{new Date(job.created_at).toLocaleDateString()}</span>
-                </div>
-              )}
-              {job.estimated_cost && (
-                <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                  <DollarSign className="h-3.5 w-3.5" />
-                  <span>Est. ${job.estimated_cost.toFixed(2)}</span>
                 </div>
               )}
             </div>

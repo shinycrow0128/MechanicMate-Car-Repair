@@ -29,7 +29,6 @@ export function NewJobModal({ open, onOpenChange }: NewJobModalProps) {
     licensePlate: "",
     serviceDescription: "",
     additionalNotes: "",
-    estimatedCost: "",
   })
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -47,7 +46,6 @@ export function NewJobModal({ open, onOpenChange }: NewJobModalProps) {
         license_plate: formData.licensePlate || null,
         service_description: formData.serviceDescription,
         additional_notes: formData.additionalNotes || null,
-        estimated_cost: formData.estimatedCost ? Number.parseFloat(formData.estimatedCost) : null,
         status: "waiting",
       })
 
@@ -63,7 +61,6 @@ export function NewJobModal({ open, onOpenChange }: NewJobModalProps) {
         licensePlate: "",
         serviceDescription: "",
         additionalNotes: "",
-        estimatedCost: "",
       })
 
       onOpenChange(false)
@@ -185,21 +182,6 @@ export function NewJobModal({ open, onOpenChange }: NewJobModalProps) {
                 onChange={(e) => setFormData({ ...formData, additionalNotes: e.target.value })}
                 rows={3}
               />
-            </div>
-            <div className="space-y-2">
-              <Label htmlFor="estimatedCost">Estimated Cost</Label>
-              <div className="relative">
-                <span className="absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground">$</span>
-                <Input
-                  id="estimatedCost"
-                  type="number"
-                  step="0.01"
-                  placeholder="0.00"
-                  className="pl-7"
-                  value={formData.estimatedCost}
-                  onChange={(e) => setFormData({ ...formData, estimatedCost: e.target.value })}
-                />
-              </div>
             </div>
           </div>
 

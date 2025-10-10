@@ -19,7 +19,6 @@ export interface Job {
   license_plate: string | null
   service_description: string
   additional_notes: string | null
-  estimated_cost: number | null
   status: "waiting" | "in_progress" | "completed"
   created_at: string
   updated_at: string

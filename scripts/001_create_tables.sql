@@ -21,7 +21,6 @@ CREATE TABLE IF NOT EXISTS public.jobs (
   license_plate TEXT,
   service_description TEXT NOT NULL,
   additional_notes TEXT,
-  estimated_cost DECIMAL(10, 2),
   status TEXT NOT NULL DEFAULT 'waiting' CHECK (status IN ('waiting', 'in_progress', 'completed')),
   created_at TIMESTAMPTZ DEFAULT NOW(),
   updated_at TIMESTAMPTZ DEFAULT NOW()
