@@ -36,7 +36,7 @@ export default async function HomePage() {
       {/* Header */}
       <div>
         <h1 className="text-3xl font-bold">Welcome to Mile Marker</h1>
-        <p className="text-muted-foreground">Here's an overview of your auto shop</p>
+        <p className="text-muted-foreground">Here's an overview of your auto maintenance</p>
       </div>
 
       {/* Stats Grid */}

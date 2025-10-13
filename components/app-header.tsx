@@ -1,10 +1,11 @@
 "use client"
 
-import { Wrench, Plus } from "lucide-react"
+import { Plus } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { MobileNav } from "@/components/mobile-nav"
 import { useState } from "react"
 import { NewJobModal } from "@/components/new-job-modal"
+import Image from "next/image"
 
 export function AppHeader() {
   const [showNewJobModal, setShowNewJobModal] = useState(false)
@@ -16,8 +17,8 @@ export function AppHeader() {
           <div className="flex items-center gap-3">
             <MobileNav />
             <div className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-orange-500">
-                <Wrench className="h-5 w-5 text-white" />
+              <div className="flex h-9 w-9 items-center justify-center rounded-lg overflow-hidden">
+                <Image src="/logo.png" alt="Mile Marker" width={36} height={36} priority />
               </div>
               <span className="text-lg font-semibold">Mile Marker</span>
             </div>
