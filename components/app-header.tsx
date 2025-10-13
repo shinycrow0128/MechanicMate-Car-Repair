@@ -19,7 +19,7 @@ export function AppHeader() {
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-orange-500">
                 <Wrench className="h-5 w-5 text-white" />
               </div>
-              <span className="text-lg font-semibold">AutoOps Lite</span>
+              <span className="text-lg font-semibold">Mile Marker</span>
             </div>
           </div>
           <Button onClick={() => setShowNewJobModal(true)} className="bg-orange-500 hover:bg-orange-600 text-white">

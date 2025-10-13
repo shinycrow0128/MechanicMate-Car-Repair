@@ -9,7 +9,7 @@ import { AppHeader } from "@/components/app-header"
 import { Suspense } from "react"
 
 export const metadata: Metadata = {
-  title: "AutoOps Lite - Auto Shop Management",
+  title: "Mile Marker - Auto Shop Management",
   description: "Calendar application for small auto shops",
   generator: "v0.app",
 }

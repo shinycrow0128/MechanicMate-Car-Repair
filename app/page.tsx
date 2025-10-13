@@ -35,7 +35,7 @@ export default async function HomePage() {
     <div className="p-4 md:p-6 space-y-6">
       {/* Header */}
       <div>
-        <h1 className="text-3xl font-bold">Welcome to AutoOps Lite</h1>
+        <h1 className="text-3xl font-bold">Welcome to Mile Marker</h1>
         <p className="text-muted-foreground">Here's an overview of your auto shop</p>
       </div>
 
